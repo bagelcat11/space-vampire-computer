@@ -1,0 +1,17 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.ascii-art {
+    white-space: pre;   /* use literal whitespace from source */
+    /* hard code everything yay */
+    /* position: absolute;  */
+    z-index: -1;
+}
+
+.button {
+    color: #6666FF;
+    /* position: absolute; */
+}
