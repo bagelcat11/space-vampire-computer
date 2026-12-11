@@ -13,7 +13,8 @@ body {
 }
 
 #nextJobButton {
-    color: #6666FF;
+    color: red;
     text-decoration: underline;
+    cursor: pointer;
     /* position: absolute; */
 }
