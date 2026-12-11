@@ -6,43 +6,47 @@
         <link rel="stylesheet" href="style.css">
     </head>
 
-  <!-- <body onload="main()"> -->
-    <body>
-    <!-- <script src="lib/webgl-utils.js"></script> -->
+  <body onload="main()">
+    <!-- <body> -->
+    <script src="main.js"></script>
     
     <!-- okay so this is cool and all but how do I get moving/interactive elements inside... -->
         <p class="ascii-art">
-    ---------------------------------
-    \                                \
-    | \                                \
+    ---------------------------------    
+    \                                \  
+    | \                                \ 
     |   ---------------------------------
     |   | ----------------------------- |
     |   | |                           | |
+    |   | |        * ------- *        | |
+    |   | |      /    /   \    \      | |
+    |   | |     <    | (O) |    >     | |
+    |   | |      \    \   /    /      | |
+    |   | |        * ------- *        | |
     |   | |                           | |
+    |   | |   <a class="button" href="">Get next job</a>            | |
     |   | |                           | |
-    |   | |                           | |
-    |   | |                           | |
-    |   | |                           | |
-    |   | |                           | |
-    |   | |                           | |
-    |   | |                           | |
-    |   | |                           | |
+    |   | |   Current job: <span id="jobNum">       </span>    | |
     |   | |                           | |
     | \ | ----------------------------- |
     |   ---------------------------------
     \   |                               |
-      \ |                               |
+      \ |                       PANCORP |
         ---------------------------------
-        </p>
 
-        <p class="ascii-art">
-     / --------- \
-   /     /---\     \
-  <     |  0  |     >
-   \     \---/     /
-     \ --------- /
-        </p>
+                     /\
+                    /  \
+    +<span class="speechBubbleBorder">--------------------------------------------------</span>+
+    | <span id="jobText">Remove biological contaminant from genetics lab.</span> |
+    +<span class="speechBubbleBorder">--------------------------------------------------</span>+
+  </p>
 
-        <a class="button" href="">Get next job</a>
+        <!-- <p class="ascii-art">
+      / ------- \
+    /    /   \    \
+   <    |  O  |    >
+    \    \   /    /
+      \ ------- /
+        </p> -->
     </body>
 </html>
