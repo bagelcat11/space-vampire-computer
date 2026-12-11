@@ -12,7 +12,8 @@ body {
     z-index: -1;
 }
 
-.button {
+#nextJobButton {
     color: #6666FF;
+    text-decoration: underline;
     /* position: absolute; */
 }
